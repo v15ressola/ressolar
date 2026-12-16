@@ -1,4 +1,4 @@
-const CACHE='v15-catalogo-v13';
+const CACHE='v15-catalogo-v14';
 const ROOT=new URL('./',self.location.href).href;
 const INDEX=new URL('index.html',ROOT).href;
 const ASSETS=['./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
